@@ -1,0 +1,20 @@
+# Node and build
+node_modules/
+dist/
+.esdata/
+.env
+.DS_Store
+*.log
+
+# Vite / React
+frontend/node_modules/
+backend/node_modules/
+frontend/dist/
+backend/dist/
+
+# Docker volumes
+esdata/
+
+# Editor files
+.vscode/
+.idea/

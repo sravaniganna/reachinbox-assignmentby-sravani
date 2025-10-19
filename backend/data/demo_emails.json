@@ -1,0 +1,47 @@
+[
+  {
+    "id": "demo-1",
+    "accountId": "demo_account",
+    "folder": "INBOX",
+    "from": "alice@example.com",
+    "to": [
+      "you@example.com"
+    ],
+    "subject": "Interested in your product",
+    "date": "2025-10-10T09:00:00.000Z",
+    "text": "Hi, I'm interested in your product. Can we schedule a demo next week?",
+    "labels": [
+      "Interested"
+    ]
+  },
+  {
+    "id": "demo-2",
+    "accountId": "demo_account",
+    "folder": "INBOX",
+    "from": "bob@example.com",
+    "to": [
+      "you@example.com"
+    ],
+    "subject": "Re: Meeting confirmation",
+    "date": "2025-09-20T14:30:00.000Z",
+    "text": "Thanks for the meeting. Looking forward to next steps.",
+    "labels": [
+      "Meeting Booked"
+    ]
+  },
+  {
+    "id": "demo-3",
+    "accountId": "demo_account",
+    "folder": "Promotions",
+    "from": "promo@store.com",
+    "to": [
+      "you@example.com"
+    ],
+    "subject": "Buy now - limited offer",
+    "date": "2025-08-01T06:00:00.000Z",
+    "text": "Limited time offer on our new product. Click here to buy!",
+    "labels": [
+      "Spam"
+    ]
+  }
+]
